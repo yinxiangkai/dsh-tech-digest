@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "Tech digest",
+    "description": "Fetch the sources and directions you configure on a schedule, rank them with a model, and produce ten Chinese summaries; save any item as clean Markdown in a local folder you choose.",
+    "detail": "docs/DETAIL.md"
+  },
+  "panel": "Tech digest"
+}

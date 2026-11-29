@@ -1,0 +1,76 @@
+{
+  "name": "dsh-tech-digest",
+  "version": "0.1.0",
+  "description": "技术速览：按用户配置的信息源与方向，定时抓取、打分、摘要，并在 DSH 左侧栏页面里推送十条，可清洗全文为 Markdown。",
+  "type": "module",
+  "license": "MIT",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "linkedom": "^0.18.9",
+    "luxon": "^3.5.0",
+    "rss-parser": "^3.13.0",
+    "turndown": "^7.2.0",
+    "turndown-plugin-gfm": "^1.0.2"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "dsh-tech-digest contributors",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "rss",
+    "digest",
+    "ai-infra",
+    "arxiv",
+    "markdown",
+    "scheduler"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yinxiangkai/dsh-tech-digest.git"
+  },
+  "homepage": "https://github.com/yinxiangkai/dsh-tech-digest#readme",
+  "bugs": {
+    "url": "https://github.com/yinxiangkai/dsh-tech-digest/issues"
+  }
+}
