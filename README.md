@@ -1,0 +1,3 @@
+# dsh-tech-digest
+
+Initializing.
